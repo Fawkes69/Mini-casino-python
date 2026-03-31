@@ -1,0 +1,4 @@
+Pseudolosowa gra hazardowa grana w wiekszosci kasyn.
+W tym programie znajduje sie jej uproszczona wersja w ktorej gracz typuje jeden z trzech kolorow
+Jak latwo sie domyslic obstawienie prawidlowego koloru oznacza zwyciestwo
+Wazna uwaga. Szansa na wypadniecie koloru zielonego nie jest rowna 33.(3)% a 2.7%(europejska wersja ruletki)

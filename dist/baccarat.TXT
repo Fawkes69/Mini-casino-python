@@ -1,0 +1,9 @@
+Gra hazardowa bedaca zaraz po blackjacku jedna z najbardziej dochodowych gier w kasynach.
+Potyczka bakaratu odbywa się na linii krupier i gracz
+Nadrzedna zasada tej gry jest to, zeby prawidlowo przewidziec, ktora ze stron swoimi kartami osiagnie lub bardziej zblizy sie do liczby 9
+Zasady dotyczace kart sa rowniez proste
+Karty 2-9: ich wartosc w baccarat odpowiada liczbie, ktora znajduje sie na karcie np. 8 = 8 punktow itd.
+Karty 10, Jopek,Krol i Krolowa: to odpowiednik wartosci 0 w baccarat.
+Karta As: oznacza jeden punkt.
+Podczas gry kazda ze stron moze dobrac maksymalnie jedna karte
+Jesli suma punktow twoich kart przekroczy 9 to odejmuje sie od niej 10 punktow np. 12 - 10 = 2

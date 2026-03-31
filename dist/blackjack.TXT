@@ -1,0 +1,8 @@
+Blackjack to jedna z najpopularniejszych gier w kasynach.
+Gracz w rozdawanych mu przez krupiera kartach uzyskac musi 21 punktow lub maksymalnie zblizyc sie do tej liczby, w zadnym wypadku nie mogac jej przekroczyc.
+W blackjacku punktacja za poszczegolne figury prezentuje sie nastepujaco
+Blotki - zgodnie z wartoscia numerowa, czyli na przyklad osemka oznacza 8 punktow
+Walet, Dama, Krol - 10 punktow
+As - 1 lub 11 punktow, w zaleznosci od tego, ktora opcja jest korzystniejsza dla gracza
+Gracz zaczyna ze wszystkimi kartami odkrytymi a krupier ma na poczatku pokazana tylko jedna karte
+Cel jest prosty. Zbliz sie lub osiagnij 21 punktow lub licz na szczescie ze krupier nie bedzie mial wiecej punktow od ciebie

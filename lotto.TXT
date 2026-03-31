@@ -1,0 +1,3 @@
+Najpopularniejsza gra hazardowa w Polsce.Zasady gry polegaja na wybraniu 6 z 49 cyfr."
+Liczby musza byc unikalne. Jesli wybierzesz te same wartosci - systemm policzy je jako jedno trafienie
+Jesli wybierzesz liczby spoza wybranego zakresu liczb - system nie uzna ich
